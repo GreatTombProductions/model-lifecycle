@@ -233,6 +233,53 @@ def parse_anthropic(html: str) -> List[dict]:
 # OpenAI
 # ---------------------------------------------------------------------------
 
+def _openai_model_ids(cell_html: str) -> List[str]:
+    """Model ids in one deprecation cell.
+
+    Prefer <code> contents, after dropping the archive-price note. A cell whose
+    remaining prose mentions a model ("New fine-tuning training on babbage-002")
+    is not that model's shutdown. A comma-separated feature list with no <code>
+    ("Datasets, prompt optimizer") is not a list of model ids either: a fragment
+    with neither a digit nor a hyphen is kept only when it is the whole cell
+    ("ada"). Plain-text fixtures have no <code> and still split on commas.
+    """
+    without_price = re.sub(
+        r'<small\b[^>]*class="[^"]*deprecation-archive-price[^"]*"[^>]*>.*?</small>',
+        " ",
+        cell_html,
+        flags=re.S,
+    )
+    codes = re.findall(r"<code[^>]*>(.*?)</code>", without_price, flags=re.S)
+    if codes:
+        remainder = re.sub(r"<code[^>]*>.*?</code>", " ", without_price, flags=re.S)
+        # A parenthetical qualifier ("(Codex models)") still names the model.
+        # Other prose ("New fine-tuning training on") does not.
+        qualifier = re.sub(r"\s*\([^)]*\)", "", _strip_tags(remainder))
+        if re.sub(r"[\s,|/]+", "", qualifier):
+            return []
+        parts: List[str] = []
+        for code in codes:
+            parts.extend(re.split(r"[|,]+", _strip_tags(code)))
+        from_code = True
+    else:
+        parts = re.split(r"[|,]+", _strip_tags(cell_html))
+        from_code = False
+    whole = _strip_tags(cell_html)
+    out: List[str] = []
+    for mid in parts:
+        mid = mid.strip()
+        if not mid:
+            continue
+        if mid.startswith("/") or "api" in mid.lower() or mid.startswith("OpenAI-Beta"):
+            continue
+        if " " in mid or "=" in mid or ":" in mid:
+            continue
+        if not from_code and mid != whole and not re.search(r"[\d-]", mid):
+            continue
+        out.append(mid)
+    return out
+
+
 def parse_openai(html: str) -> List[dict]:
     """
     Parse the OpenAI API deprecations page.
@@ -268,38 +315,31 @@ def parse_openai(html: str) -> List[dict]:
         m = re.findall(r"(\d{4}-\d{2}-\d{2}):", before)
         ann_date = m[-1] if m else None
 
+        i_notice = next(
+            (i for i, h in enumerate(header) if "notice" in h.lower() or h.lower().startswith("announc")),
+            None,
+        )
         for row in rows[1:]:
-            cells = [_strip_tags(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", row, flags=re.S)]
+            raw_cells = re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", row, flags=re.S)
+            cells = [_strip_tags(c) for c in raw_cells]
             if len(cells) <= max(i_date, i_model, i_repl):
                 continue
             ret_date = _parse_us_date(cells[i_date])
             if not ret_date:
                 continue
-            # Split on [|,] only — never on whitespace. Model IDs never contain
-            # spaces/equals/colons, so whitespace-fragmented descriptive cells
-            # ("New fine-tuning training on babbage-002") would mint garbage
-            # records under whitespace splitting. (Fix ported from notice-policy,
-            # S126.)
-            for mid in re.split(r"[|,]+", cells[i_model]):
-                mid = mid.strip()
-                if not mid:
-                    continue
-                # Row-level exclusions:
-                #  - API/system deprecations are not models (Assistants API,
-                #    Videos API, /v1/engines, OpenAI-Beta: ...)
-                #  - descriptive cells are not model IDs — model IDs never
-                #    contain spaces/equals/colons
-                if mid.startswith("/") or "api" in mid.lower() or mid.startswith("OpenAI-Beta"):
-                    continue
-                if " " in mid or "=" in mid or ":" in mid:
-                    continue
+            # A Notice date column is what the page states. The older
+            # "YYYY-MM-DD:" heading walk remains only when that column is absent.
+            announced = ann_date
+            if i_notice is not None and i_notice < len(cells):
+                announced = _parse_us_date(cells[i_notice]) or ann_date
+            for mid in _openai_model_ids(raw_cells[i_model]):
                 status = "retired" if ret_date <= _today_iso() else "deprecated"
                 records.append({
                     "vendor": "OpenAI",
                     "family": mid,
                     "model_id": mid,
                     "status": status,
-                    "announced": ann_date,
+                    "announced": announced,
                     "retirement": ret_date,
                     "replacement": cells[i_repl] or None,
                     "source_url": OPENAI_URL,

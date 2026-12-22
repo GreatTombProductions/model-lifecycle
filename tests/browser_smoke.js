@@ -28,7 +28,7 @@ const { chromium } = require('playwright');
     const s45 = card('claude-sonnet-4-5-20250929');
     await s45.waitFor();
     const s45text = await s45.textContent();
-    assert(/Deprecated/i.test(s45text) && s45text.includes('claude-sonnet-5-5'), s45text);
+    assert(/Retired/i.test(s45text) && s45text.includes('claude-sonnet-5-6') && !s45text.includes('claude-sonnet-5-5'), s45text);
     assert(/Nov(ember)? 30, 2026/.test(s45text), s45text);
 
     await page.fill('#search', 'deepseek-v4-flash');
@@ -48,7 +48,7 @@ const { chromium } = require('playwright');
 
     assert.deepStrictEqual(errors, []);
     assert.deepStrictEqual(foreign, [], `third-party requests: ${foreign}`);
-    console.log(`Browser smoke passed (${base}): 3 capture receipts, Sonnet 4.5 deprecated with date + replacement, DeepSeek retired without date, Mythos Preview TBA, active filter, no errors, no third-party requests.`);
+    console.log(`Browser smoke passed (${base}): 3 capture receipts, Sonnet 4.5 retired with date + replacement, DeepSeek retired without date, Mythos Preview TBA, active filter, no errors, no third-party requests.`);
   } finally {
     await browser.close();
   }

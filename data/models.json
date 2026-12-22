@@ -1,259 +1,36 @@
 {
-  "generated_at": "2026-10-30T21:00:56+00:00",
-  "as_of": "2026-10-30",
+  "generated_at": "2026-12-22T09:46:07+00:00",
+  "as_of": "2026-12-22",
   "sources": [
     {
       "vendor": "Anthropic",
       "url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "status": "ok",
-      "fetched_at": "2026-10-30T20:55:14+00:00",
-      "bytes": 627377,
-      "raw_sha256": "782e8b6481a68d561cd10b80abed77ab5b7750f7ad3b05cf13f8ecaeb2191010",
+      "fetched_at": "2026-12-22T09:39:57+00:00",
+      "bytes": 675176,
+      "raw_sha256": "9fcdf70072aff1b6c6ccd6cca6ac6fd164ac6f9cd5ad83bd71a3cdb95e9862ee",
       "note": null
     },
     {
       "vendor": "OpenAI",
       "url": "https://developers.openai.com/api/docs/deprecations",
       "status": "ok",
-      "fetched_at": "2026-10-30T20:55:14+00:00",
-      "bytes": 510656,
-      "raw_sha256": "4c790c47fe893cf969163162ee5a23ccf94e4b691e2d49525d4ad25b6a6c0fb5",
+      "fetched_at": "2026-12-22T09:39:57+00:00",
+      "bytes": 461788,
+      "raw_sha256": "071fcf1f6d3249697bafc51a6742fb3b9b773e85ec8a4e899556433aafce1cfe",
       "note": null
     },
     {
       "vendor": "DeepSeek",
       "url": "https://api-docs.deepseek.com/",
       "status": "gap",
-      "fetched_at": "2026-10-30T20:55:14+00:00",
-      "bytes": 51222,
-      "raw_sha256": "723bbdcf0b8fd45ae629b0c9fa3939bbfa2af368c69c2ce37ff532049ddde9e3",
+      "fetched_at": "2026-12-22T09:39:57+00:00",
+      "bytes": 51288,
+      "raw_sha256": "ab253bc8af04e0dce9a0cc35334eed2df7ec2f4a6181c505d6a212baee88bf47",
       "note": "DeepSeek publishes no model deprecation page. Only retirements stated in its API docs (the model table's footnote) are listed, and it publishes no retirement dates. Treat it as a documented gap, not a clean bill of health."
     }
   ],
   "models": [
-    {
-      "vendor": "Anthropic",
-      "model_id": "claude-sonnet-4-5-20250929",
-      "status": "deprecated",
-      "stated_status": "Deprecated",
-      "announced": "2026-09-30",
-      "retirement": "2026-11-30",
-      "retirement_not_before": null,
-      "replacement": "claude-sonnet-5-5",
-      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
-      "note": null,
-      "family": "Claude Sonnet 4.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "chatgpt-image-latest",
-      "model_id": "chatgpt-image-latest",
-      "status": "deprecated",
-      "announced": "2026-06-02",
-      "retirement": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-image-1-mini",
-      "model_id": "gpt-image-1-mini",
-      "status": "deprecated",
-      "announced": "2026-06-02",
-      "retirement": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-image-1.5",
-      "model_id": "gpt-image-1.5",
-      "status": "deprecated",
-      "announced": "2026-06-02",
-      "retirement": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-image-1.5-2025-12-16",
-      "model_id": "gpt-image-1.5-2025-12-16",
-      "status": "deprecated",
-      "announced": "2026-06-02",
-      "retirement": "2026-12-01",
-      "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5",
-      "model_id": "gpt-5",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-2025-08-07",
-      "model_id": "gpt-5-2025-08-07",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-mini",
-      "model_id": "gpt-5-mini",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-terra",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-mini-2025-08-07",
-      "model_id": "gpt-5-mini-2025-08-07",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-terra",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-nano",
-      "model_id": "gpt-5-nano",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-luna",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-nano-2025-08-07",
-      "model_id": "gpt-5-nano-2025-08-07",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-luna",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-pro",
-      "model_id": "gpt-5-pro",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "gpt-5-pro-2025-10-06",
-      "model_id": "gpt-5-pro-2025-10-06",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "o3",
-      "model_id": "o3",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "o3-2025-04-16",
-      "model_id": "o3-2025-04-16",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "o3-pro",
-      "model_id": "o3-pro",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
-    {
-      "vendor": "OpenAI",
-      "family": "o3-pro-2025-06-10",
-      "model_id": "o3-pro-2025-06-10",
-      "status": "deprecated",
-      "announced": "2026-06-11",
-      "retirement": "2026-12-11",
-      "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
-      "source_url": "https://developers.openai.com/api/docs/deprecations",
-      "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
-    },
     {
       "vendor": "OpenAI",
       "family": "gpt-4o-mini-tts",
@@ -264,8 +41,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -277,8 +54,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -290,8 +67,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -303,8 +80,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -316,8 +93,125 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4.1",
+      "model_id": "gpt-4.1",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4.1-2025-04-14",
+      "model_id": "gpt-4.1-2025-04-14",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4.1-mini",
+      "model_id": "gpt-4.1-mini",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4.1-mini-2025-04-14",
+      "model_id": "gpt-4.1-mini-2025-04-14",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4o",
+      "model_id": "gpt-4o",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4o-2024-08-06",
+      "model_id": "gpt-4o-2024-08-06",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4o-2024-11-20",
+      "model_id": "gpt-4o-2024-11-20",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4o-mini",
+      "model_id": "gpt-4o-mini",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4o-mini-2024-07-18",
+      "model_id": "gpt-4o-mini-2024-07-18",
+      "status": "deprecated",
+      "announced": "2026-10-14",
+      "retirement": "2027-01-14",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -329,8 +223,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -342,8 +236,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -355,8 +249,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -368,8 +262,8 @@
       "replacement": "gpt-4o-mini-transcribe-2025-12-15",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -381,8 +275,8 @@
       "replacement": "gpt-realtime-2.1",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -394,8 +288,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -407,8 +301,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -420,8 +314,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -433,8 +327,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -446,8 +340,8 @@
       "replacement": "gpt-realtime-2.1",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -459,8 +353,8 @@
       "replacement": "gpt-realtime-2.1",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -472,8 +366,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -485,8 +379,62 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "model_id": "claude-opus-4-5-20251101",
+      "status": "deprecated",
+      "stated_status": "Deprecated",
+      "announced": "2026-11-23",
+      "retirement": "2027-01-22",
+      "retirement_not_before": null,
+      "replacement": "claude-opus-5-6 or claude-opus-5-5",
+      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "note": null,
+      "family": "Claude Opus 4.5",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5.5-cyber-preview",
+      "model_id": "gpt-5.5-cyber-preview",
+      "status": "deprecated",
+      "announced": "2026-11-05",
+      "retirement": "2027-02-01",
+      "replacement": "The most capable cyber model available to you.",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-image-2",
+      "model_id": "gpt-image-2",
+      "status": "deprecated",
+      "announced": "2026-11-10",
+      "retirement": "2027-02-10",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-image-2-2026-04-21",
+      "model_id": "gpt-image-2-2026-04-21",
+      "status": "deprecated",
+      "announced": "2026-11-10",
+      "retirement": "2027-02-10",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -498,8 +446,8 @@
       "replacement": "gpt-live-transcribe or gpt-transcribe",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -511,8 +459,8 @@
       "replacement": "gpt-live-transcribe or gpt-transcribe",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -524,8 +472,8 @@
       "replacement": "gpt-live-transcribe or gpt-transcribe",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -537,8 +485,8 @@
       "replacement": "gpt-live-transcribe or gpt-transcribe",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -550,8 +498,8 @@
       "replacement": "gpt-live-transcribe or gpt-transcribe",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -560,11 +508,11 @@
       "status": "deprecated",
       "announced": "2026-10-01",
       "retirement": "2027-04-01",
-      "replacement": "gpt-6-sol",
+      "replacement": "gpt-6.2-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -573,11 +521,11 @@
       "status": "deprecated",
       "announced": "2026-10-01",
       "retirement": "2027-04-01",
-      "replacement": "gpt-6-sol",
+      "replacement": "gpt-6.2-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -586,11 +534,11 @@
       "status": "deprecated",
       "announced": "2026-10-01",
       "retirement": "2027-04-01",
-      "replacement": "gpt-6-sol",
+      "replacement": "gpt-6.2-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -602,8 +550,8 @@
       "replacement": "gpt-6-luna",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -615,8 +563,34 @@
       "replacement": "gpt-6-luna",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-live-1",
+      "model_id": "gpt-live-1",
+      "status": "deprecated",
+      "announced": "2026-12-01",
+      "retirement": "2027-06-01",
+      "replacement": "gpt-live-1.1",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-realtime-2",
+      "model_id": "gpt-realtime-2",
+      "status": "deprecated",
+      "announced": "2026-12-01",
+      "retirement": "2027-06-01",
+      "replacement": "gpt-realtime-2.1",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -630,8 +604,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Deprecated; retirement date to be announced",
       "family": "Claude Mythos Preview",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -645,8 +619,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Fable 5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -660,8 +634,23 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Fable 5.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "model_id": "claude-fable-5-2",
+      "status": "active",
+      "stated_status": "Active",
+      "announced": null,
+      "retirement": null,
+      "retirement_not_before": "2027-11-09",
+      "replacement": null,
+      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "note": null,
+      "family": "Claude Fable 5.2",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -675,8 +664,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Haiku 4.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -690,8 +679,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Haiku 5.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -705,8 +694,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Mythos 5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -720,23 +709,23 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Mythos 5.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
-      "model_id": "claude-opus-4-5-20251101",
+      "model_id": "claude-mythos-5-2",
       "status": "active",
       "stated_status": "Active",
       "announced": null,
       "retirement": null,
-      "retirement_not_before": "2026-11-24",
+      "retirement_not_before": "2027-11-09",
       "replacement": null,
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
-      "family": "Claude Opus 4.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "family": "Claude Mythos 5.2",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -750,8 +739,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 4.6",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -765,8 +754,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 4.7",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -780,8 +769,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 4.8",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -795,8 +784,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -810,8 +799,23 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 5.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "model_id": "claude-opus-5-6",
+      "status": "active",
+      "stated_status": "Active",
+      "announced": null,
+      "retirement": null,
+      "retirement_not_before": "2027-12-21",
+      "replacement": null,
+      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "note": null,
+      "family": "Claude Opus 5.6",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -825,8 +829,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Sonnet 4.6",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -840,8 +844,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Sonnet 5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -855,8 +859,23 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Sonnet 5.5",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "model_id": "claude-sonnet-5-6",
+      "status": "active",
+      "stated_status": "Active",
+      "announced": null,
+      "retirement": null,
+      "retirement_not_before": "2027-12-21",
+      "replacement": null,
+      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "note": null,
+      "family": "Claude Sonnet 5.6",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -868,8 +887,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -881,8 +900,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -894,8 +913,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -907,8 +926,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -920,8 +939,8 @@
       "replacement": "babbage-002",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -933,8 +952,8 @@
       "replacement": "babbage-002",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -946,8 +965,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -959,8 +978,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -972,8 +991,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -985,8 +1004,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -998,8 +1017,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1011,8 +1030,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1024,8 +1043,8 @@
       "replacement": "davinci-002",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1037,8 +1056,8 @@
       "replacement": "davinci-002",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1050,8 +1069,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1063,8 +1082,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1076,8 +1095,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1089,8 +1108,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1102,8 +1121,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1115,8 +1134,8 @@
       "replacement": "gpt-3.5-turbo-instruct",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1128,8 +1147,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1141,8 +1160,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1154,8 +1173,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1167,8 +1186,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1180,8 +1199,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1193,8 +1212,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1206,8 +1225,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1219,8 +1238,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1232,8 +1251,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1245,8 +1264,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1258,8 +1277,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1271,8 +1290,8 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1284,8 +1303,21 @@
       "replacement": "text-embedding-3-small",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4-0314",
+      "model_id": "gpt-4-0314",
+      "status": "retired",
+      "announced": "2023-06-13",
+      "retirement": "2024-06-13",
+      "replacement": "gpt-4o",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1297,8 +1329,8 @@
       "replacement": "gpt-3.5-turbo",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1310,8 +1342,8 @@
       "replacement": "gpt-3.5-turbo",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1323,8 +1355,8 @@
       "replacement": "gpt-3.5-turbo",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1337,8 +1369,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 1.0",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1351,8 +1383,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 1.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1365,8 +1397,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 1.2",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1379,8 +1411,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 1.3",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1393,8 +1425,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude Instant 1.0",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1407,8 +1439,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude Instant 1.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1421,8 +1453,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude Instant 1.2",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1434,8 +1466,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1447,8 +1479,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1460,21 +1492,21 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
       "family": "gpt-4-32k-0314",
       "model_id": "gpt-4-32k-0314",
       "status": "retired",
-      "announced": "2024-06-06",
+      "announced": "2023-06-13",
       "retirement": "2025-06-06",
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1486,8 +1518,8 @@
       "replacement": "gpt-4o",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1499,8 +1531,8 @@
       "replacement": "gpt-4.1",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1513,8 +1545,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 2.0",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1527,8 +1559,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 2.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1541,8 +1573,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 3 Sonnet",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1554,8 +1586,8 @@
       "replacement": "o3",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1567,8 +1599,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1580,8 +1612,8 @@
       "replacement": "gpt-realtime-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1593,8 +1625,8 @@
       "replacement": "o4-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1606,8 +1638,8 @@
       "replacement": "omni-moderation",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1619,8 +1651,8 @@
       "replacement": "omni-moderation",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1632,8 +1664,8 @@
       "replacement": "omni-moderation",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1646,8 +1678,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 3.5 Sonnet",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1660,8 +1692,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 3.5 Sonnet",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1674,8 +1706,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": "Not in the current status table; dates from the vendor's deprecation history",
       "family": "Claude 3 Opus",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1687,8 +1719,8 @@
       "replacement": "gpt-5-codex-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1700,8 +1732,8 @@
       "replacement": "gpt-5.1-chat-latest",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1715,8 +1747,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude 3.5 Haiku",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1730,8 +1762,60 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude 3.7 Sonnet",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4-0125-preview",
+      "model_id": "gpt-4-0125-preview",
+      "status": "retired",
+      "announced": "2025-09-26",
+      "retirement": "2026-03-26",
+      "replacement": "gpt-5 , or gpt-4.1 for latency-sensitive tasks that don\u2019t require reasoning",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4-0314",
+      "model_id": "gpt-4-0314",
+      "status": "retired",
+      "announced": "2025-09-26",
+      "retirement": "2026-03-26",
+      "replacement": "gpt-5 , or gpt-4.1 for latency-sensitive tasks that don\u2019t require reasoning",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4-turbo-preview",
+      "model_id": "gpt-4-turbo-preview",
+      "status": "retired",
+      "announced": "2025-09-26",
+      "retirement": "2026-03-26",
+      "replacement": "gpt-5 , or gpt-4.1 for latency-sensitive tasks that don\u2019t require reasoning",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-4-turbo-preview-completions",
+      "model_id": "gpt-4-turbo-preview-completions",
+      "status": "retired",
+      "announced": "2025-09-26",
+      "retirement": "2026-03-26",
+      "replacement": "gpt-5 , or gpt-4.1 for latency-sensitive tasks that don\u2019t require reasoning",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1745,8 +1829,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude 3 Haiku",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1758,8 +1842,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1771,8 +1855,8 @@
       "replacement": "gpt-audio-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1784,8 +1868,8 @@
       "replacement": "gpt-realtime-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1797,8 +1881,8 @@
       "replacement": "gpt-realtime-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1810,8 +1894,8 @@
       "replacement": "gpt-realtime-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1823,8 +1907,8 @@
       "replacement": "gpt-realtime-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1833,11 +1917,11 @@
       "status": "retired",
       "announced": "2025-11-14",
       "retirement": "2026-05-12",
-      "replacement": "gpt-image-2 , gpt-image-1 , or gpt-image-1-mini",
+      "replacement": "Image generation guide",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1846,11 +1930,11 @@
       "status": "retired",
       "announced": "2025-11-14",
       "retirement": "2026-05-12",
-      "replacement": "gpt-image-2 , gpt-image-1 , or gpt-image-1-mini",
+      "replacement": "Image generation guide",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1864,8 +1948,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 4",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -1879,8 +1963,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Sonnet 4",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1892,8 +1976,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1905,8 +1989,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1918,8 +2002,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1931,8 +2015,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1944,8 +2028,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1957,8 +2041,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1970,8 +2054,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1983,8 +2067,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -1996,8 +2080,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2009,8 +2093,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2022,8 +2106,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2035,8 +2119,8 @@
       "replacement": "gpt-audio-1.5",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2048,8 +2132,8 @@
       "replacement": "gpt-realtime-2.1-mini",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2061,8 +2145,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2074,8 +2158,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2087,8 +2171,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2100,8 +2184,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "Anthropic",
@@ -2115,8 +2199,8 @@
       "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
       "note": null,
       "family": "Claude Opus 4.1",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2128,8 +2212,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2141,8 +2225,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2151,11 +2235,11 @@
       "status": "retired",
       "announced": "2026-03-24",
       "retirement": "2026-09-24",
-      "replacement": "\u2014",
+      "replacement": "No one-to-one replacement",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2164,11 +2248,11 @@
       "status": "retired",
       "announced": "2026-03-24",
       "retirement": "2026-09-24",
-      "replacement": "\u2014",
+      "replacement": "No one-to-one replacement",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2177,11 +2261,11 @@
       "status": "retired",
       "announced": "2026-03-24",
       "retirement": "2026-09-24",
-      "replacement": "\u2014",
+      "replacement": "No one-to-one replacement",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2190,11 +2274,11 @@
       "status": "retired",
       "announced": "2026-03-24",
       "retirement": "2026-09-24",
-      "replacement": "\u2014",
+      "replacement": "No one-to-one replacement",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2203,11 +2287,11 @@
       "status": "retired",
       "announced": "2026-03-24",
       "retirement": "2026-09-24",
-      "replacement": "\u2014",
+      "replacement": "No one-to-one replacement",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2219,8 +2303,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2232,8 +2316,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2245,8 +2329,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2258,8 +2342,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2271,8 +2355,8 @@
       "replacement": "The most capable cyber model available to you.",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2284,8 +2368,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2297,8 +2381,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2310,8 +2394,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2323,8 +2407,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2336,8 +2420,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2349,8 +2433,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2362,8 +2446,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2375,8 +2459,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2388,8 +2472,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2401,8 +2485,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2414,8 +2498,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2427,8 +2511,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2440,8 +2524,8 @@
       "replacement": "gpt-5.6-luna",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2453,8 +2537,8 @@
       "replacement": "gpt-5.6-luna",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2466,8 +2550,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2479,8 +2563,8 @@
       "replacement": "gpt-image-2.5-sunburst or gpt-image-2.5-flare",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2492,8 +2576,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2505,8 +2589,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2518,8 +2602,8 @@
       "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2531,8 +2615,8 @@
       "replacement": "gpt-5.6-sol ( reasoning.mode: pro )",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2544,8 +2628,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2557,8 +2641,8 @@
       "replacement": "gpt-5.6-sol",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2570,8 +2654,8 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "OpenAI",
@@ -2583,8 +2667,231 @@
       "replacement": "gpt-5.6-terra",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "note": null,
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "Anthropic",
+      "model_id": "claude-sonnet-4-5-20250929",
+      "status": "retired",
+      "stated_status": "Retired",
+      "announced": "2026-09-30",
+      "retirement": "2026-11-30",
+      "retirement_not_before": null,
+      "replacement": "claude-sonnet-5-6",
+      "source_url": "https://docs.claude.com/en/docs/about-claude/model-deprecations",
+      "note": null,
+      "family": "Claude Sonnet 4.5",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "chatgpt-image-latest",
+      "model_id": "chatgpt-image-latest",
+      "status": "retired",
+      "announced": "2026-06-02",
+      "retirement": "2026-12-01",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-image-1-mini",
+      "model_id": "gpt-image-1-mini",
+      "status": "retired",
+      "announced": "2026-06-02",
+      "retirement": "2026-12-01",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-image-1.5",
+      "model_id": "gpt-image-1.5",
+      "status": "retired",
+      "announced": "2026-06-02",
+      "retirement": "2026-12-01",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-image-1.5-2025-12-16",
+      "model_id": "gpt-image-1.5-2025-12-16",
+      "status": "retired",
+      "announced": "2026-06-02",
+      "retirement": "2026-12-01",
+      "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5",
+      "model_id": "gpt-5",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-2025-08-07",
+      "model_id": "gpt-5-2025-08-07",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-mini",
+      "model_id": "gpt-5-mini",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.1-terra",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-mini-2025-08-07",
+      "model_id": "gpt-5-mini-2025-08-07",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.1-terra",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-nano",
+      "model_id": "gpt-5-nano",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-nano-2025-08-07",
+      "model_id": "gpt-5-nano-2025-08-07",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6-luna",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-pro",
+      "model_id": "gpt-5-pro",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "gpt-5-pro-2025-10-06",
+      "model_id": "gpt-5-pro-2025-10-06",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "o3",
+      "model_id": "o3",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "o3-2025-04-16",
+      "model_id": "o3-2025-04-16",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "o3-pro",
+      "model_id": "o3-pro",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
+    },
+    {
+      "vendor": "OpenAI",
+      "family": "o3-pro-2025-06-10",
+      "model_id": "o3-pro-2025-06-10",
+      "status": "retired",
+      "announced": "2026-06-11",
+      "retirement": "2026-12-11",
+      "replacement": "gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "note": null,
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "DeepSeek",
@@ -2597,9 +2904,9 @@
       "retirement_not_before": null,
       "replacement": "deepseek-flash",
       "source_url": "https://api-docs.deepseek.com/",
-      "note": "DeepSeek's API docs: Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1017, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired; their requests are served by DeepSeek-V4.1-Flash-1017 and billed at the Flash price. No retirement date is published.",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "note": "DeepSeek's API docs: Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired; their requests are served by DeepSeek-V4.1-Flash-1214 and billed at the Flash price. No retirement date is published.",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     },
     {
       "vendor": "DeepSeek",
@@ -2612,9 +2919,9 @@
       "retirement_not_before": null,
       "replacement": "deepseek-flash",
       "source_url": "https://api-docs.deepseek.com/",
-      "note": "DeepSeek's API docs: Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1017, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired; their requests are served by DeepSeek-V4.1-Flash-1017 and billed at the Flash price. No retirement date is published.",
-      "as_of": "2026-10-30",
-      "fetched_at": "2026-10-30T20:55:14+00:00"
+      "note": "DeepSeek's API docs: Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired; their requests are served by DeepSeek-V4.1-Flash-1214 and billed at the Flash price. No retirement date is published.",
+      "as_of": "2026-12-22",
+      "fetched_at": "2026-12-22T09:39:57+00:00"
     }
   ]
 }

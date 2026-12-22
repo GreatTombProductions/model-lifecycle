@@ -93,7 +93,8 @@ class TestOpenAIParser(unittest.TestCase):
         by_id = {r["model_id"]: r for r in recs}
         self.assertIn("gpt-5-2025-08-07", by_id)
         r = by_id["gpt-5-2025-08-07"]
-        self.assertEqual(r["status"], "deprecated")  # 2026-12-11 is in the future
+        # Status follows the shutdown date against the day the test runs.
+        self.assertEqual(r["status"], "retired" if r["retirement"] <= P._today_iso() else "deprecated")
         self.assertEqual(r["announced"], "2026-06-11")
         self.assertEqual(r["retirement"], "2026-12-11")
         self.assertEqual(r["replacement"], "gpt-5.6-sol")
@@ -110,6 +111,31 @@ class TestOpenAIParser(unittest.TestCase):
         by_id = {r["model_id"]: r for r in recs}
         self.assertIn("gpt-5.2-chat-latest", by_id)
         self.assertEqual(by_id["gpt-5.2-chat-latest"]["announced"], "2026-05-08")
+
+    def test_december_2026_code_cell_and_feature_list(self):
+        html = """
+        <table>
+        <tr><th>Shutdown date</th><th>Affected model or feature</th><th>Listed replacement</th><th>Notice date</th></tr>
+        <tr><td>Jan 4, 2024</td><td><code>text-davinci-003</code> <small class="deprecation-archive-price">Historical price $20.00 / 1M tokens</small></td><td><code>gpt-3.5-turbo-instruct</code></td><td>Jul 6, 2023</td></tr>
+        <tr><td>Dec 11, 2026</td><td><code>gpt-5</code>, <code>gpt-5-2025-08-07</code></td><td><code>gpt-6.2-sol</code></td><td>Jun 11, 2026</td></tr>
+        <tr><td>Nov 30, 2026</td><td>Evals API and dashboard, Datasets, prompt optimizer</td><td>Promptfoo</td><td>Jun 3, 2026</td></tr>
+        <tr><td>July 21, 2025</td><td>ada</td><td>babbage-002</td><td>Jul 6, 2023</td></tr>
+        <tr><td>Oct 28, 2024</td><td>New fine-tuning training on <code>babbage-002</code></td><td><code>gpt-4o-mini</code></td><td>Aug 29, 2024</td></tr>
+        <tr><td>Mar 23, 2023</td><td><code>code-davinci-002</code> (Codex models)</td><td><code>gpt-4o</code></td><td>Mar 20, 2023</td></tr>
+        </table>
+        """
+        recs = P.parse_openai(html)
+        by_id = {r["model_id"]: r for r in recs}
+        self.assertEqual(by_id["text-davinci-003"]["announced"], "2023-07-06")
+        self.assertEqual(by_id["text-davinci-003"]["retirement"], "2024-01-04")
+        self.assertEqual(by_id["text-davinci-003"]["replacement"], "gpt-3.5-turbo-instruct")
+        self.assertEqual(by_id["gpt-5"]["replacement"], "gpt-6.2-sol")
+        self.assertEqual(by_id["gpt-5-2025-08-07"]["announced"], "2026-06-11")
+        self.assertNotIn("Datasets", by_id)
+        self.assertEqual(by_id["ada"]["retirement"], "2025-07-21")
+        self.assertNotIn("2024-10-28", [r["retirement"] for r in recs if r["model_id"] == "babbage-002"])
+        self.assertEqual(by_id["code-davinci-002"]["retirement"], "2023-03-23")
+        self.assertEqual(by_id["code-davinci-002"]["announced"], "2023-03-20")
 
 
 class TestDateHelpers(unittest.TestCase):

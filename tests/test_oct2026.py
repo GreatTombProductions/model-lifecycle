@@ -117,11 +117,27 @@ class TestRealCaptures(unittest.TestCase):
 
     def test_october_layout(self):
         raw = HERE.parent / "data" / "raw"
-        a = self._parse(sorted(raw.glob("anthropic-*.html"))[-1])
+        a = self._parse(raw / "anthropic-20261030T205514Z.html")
+        self.assertEqual(a["claude-sonnet-4-5-20250929"]["stated_status"], "Deprecated")
         self.assertEqual(a["claude-sonnet-4-5-20250929"]["status"], "deprecated")
         self.assertEqual(a["claude-3-opus-20240229"]["announced"], "2025-06-30")
-        d = self._parse(sorted(raw.glob("deepseek-*.html"))[-1])
+        d = self._parse(raw / "deepseek-20261030T205514Z.html")
         self.assertEqual(d["deepseek-v4-flash"]["status"], "retired")
+
+    def test_december_2026_vendor_says_sonnet_45_retired(self):
+        raw = HERE.parent / "data" / "raw"
+        a = self._parse(raw / "anthropic-20261222T093957Z.html")
+        row = a["claude-sonnet-4-5-20250929"]
+        self.assertEqual(row["stated_status"], "Retired")
+        self.assertEqual(row["status"], "retired")
+        self.assertEqual(row["announced"], "2026-09-30")
+        self.assertEqual(row["retirement"], "2026-11-30")
+        self.assertEqual(row["replacement"], "claude-sonnet-5-6")
+        opus = a["claude-opus-4-5-20251101"]
+        self.assertEqual(opus["stated_status"], "Deprecated")
+        self.assertEqual(opus["announced"], "2026-11-23")
+        self.assertEqual(opus["retirement"], "2027-01-22")
+        self.assertEqual(opus["replacement"], "claude-opus-5-6 or claude-opus-5-5")
 
 
 class TestBuildGates(unittest.TestCase):
