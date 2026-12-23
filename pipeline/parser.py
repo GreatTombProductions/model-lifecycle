@@ -324,6 +324,9 @@ def parse_openai(html: str) -> List[dict]:
             cells = [_strip_tags(c) for c in raw_cells]
             if len(cells) <= max(i_date, i_model, i_repl):
                 continue
+            # "Jun 13, 2024 Earliest estimate" is not a shutdown date.
+            if re.search(r"earliest|estimate", cells[i_date], flags=re.I):
+                continue
             ret_date = _parse_us_date(cells[i_date])
             if not ret_date:
                 continue

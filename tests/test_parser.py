@@ -122,6 +122,7 @@ class TestOpenAIParser(unittest.TestCase):
         <tr><td>July 21, 2025</td><td>ada</td><td>babbage-002</td><td>Jul 6, 2023</td></tr>
         <tr><td>Oct 28, 2024</td><td>New fine-tuning training on <code>babbage-002</code></td><td><code>gpt-4o-mini</code></td><td>Aug 29, 2024</td></tr>
         <tr><td>Mar 23, 2023</td><td><code>code-davinci-002</code> (Codex models)</td><td><code>gpt-4o</code></td><td>Mar 20, 2023</td></tr>
+        <tr><td>Jun 13, 2024 Earliest estimate</td><td><code>gpt-4-0314</code></td><td><code>gpt-4o</code></td><td>Jun 13, 2023</td></tr>
         </table>
         """
         recs = P.parse_openai(html)
@@ -136,6 +137,8 @@ class TestOpenAIParser(unittest.TestCase):
         self.assertNotIn("2024-10-28", [r["retirement"] for r in recs if r["model_id"] == "babbage-002"])
         self.assertEqual(by_id["code-davinci-002"]["retirement"], "2023-03-23")
         self.assertEqual(by_id["code-davinci-002"]["announced"], "2023-03-20")
+        # An earliest estimate is not a shutdown date.
+        self.assertNotIn("gpt-4-0314", by_id)
 
 
 class TestDateHelpers(unittest.TestCase):
